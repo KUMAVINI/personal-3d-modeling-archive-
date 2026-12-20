@@ -9,6 +9,8 @@
 | ![흰색 조명을 켠 무대](images/diorama-stage.jpg) | ![파란색 조명을 켠 무대와 객석](images/diorama-blue-hall.jpg) |
 | **입구 계단과 간판** | **위에서 본 모습** |
 | ![입구 계단과 간판](images/diorama-stairs.jpg) | ![위에서 본 전체 구조](images/diorama-top.jpg) |
+| **Fusion 360 첫 모델링** | **소품을 더한 모델링** |
+| ![Fusion 360 첫 모델링](images/diorama-cad-1.jpg) | ![소품을 더한 모델링](images/diorama-cad-2.jpg) |
 
 애니메이션 「봇치 더 락!」에 나오는 라이브하우스 STARRY를 참고해 만든 디오라마입니다. 무대 조명은 LED를 넣어 실제로 켜지고 각도도 조절할 수 있습니다. [제작기 보기](https://blog.naver.com/dhelwllcd/223815022405)
 
