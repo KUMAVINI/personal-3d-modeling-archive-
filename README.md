@@ -4,28 +4,13 @@
 
 ## 라이브하우스 디오라마 (2025년 3월)
 
-애니메이션 「봇치 더 락!」에 나오는 라이브하우스 STARRY를 참고해 만든 디오라마입니다. 무대 조명은 LED를 넣어 실제로 켜지고 각도도 조절할 수 있습니다.
-
 | 흰색 조명 | 파란색 조명 |
 |---|---|
-| ![흰색 조명을 켠 무대](images/diorama-stage.jpg) | ![파란색 조명을 켠 무대](images/diorama-blue-stage.jpg) |
-| ![흰색 조명을 켠 무대와 객석](images/diorama-hall.jpg) | ![파란색 조명을 켠 무대와 객석](images/diorama-blue-hall.jpg) |
+| ![흰색 조명을 켠 무대](images/diorama-stage.jpg) | ![파란색 조명을 켠 무대와 객석](images/diorama-blue-hall.jpg) |
+| **입구 계단과 간판** | **위에서 본 모습** |
+| ![입구 계단과 간판](images/diorama-stairs.jpg) | ![위에서 본 전체 구조](images/diorama-top.jpg) |
 
-| 입구 계단과 간판 | 옆에서 본 계단과 철골 |
-|---|---|
-| ![입구 계단과 간판](images/diorama-stairs.jpg) | ![옆에서 본 계단과 철골](images/diorama-side.jpg) |
-
-| 위에서 본 전체 구조 | 조명에 LED 넣기 |
-|---|---|
-| ![위에서 본 전체 구조](images/diorama-top.jpg) | ![조명 부품에 넣은 LED](images/diorama-led.jpg) |
-
-프린터로 한 번에 출력할 수 있는 크기(256mm)에 맞춰 계단, 무대, 객석, 철골 구조물로 나눠 만들었습니다. 간단한 형태로 시작해서 철골과 테이블, 소품을 하나씩 더해 갔습니다.
-
-| 첫 모델링 | 소품을 더한 모델링 |
-|---|---|
-| ![첫 모델링](images/diorama-cad-1.jpg) | ![소품을 더한 모델링](images/diorama-cad-2.jpg) |
-
-[첫 번째 제작기](https://blog.naver.com/dhelwllcd/223802553014) · [완성 글](https://blog.naver.com/dhelwllcd/223815022405)
+애니메이션 「봇치 더 락!」에 나오는 라이브하우스 STARRY를 참고해 만든 디오라마입니다. 무대 조명은 LED를 넣어 실제로 켜지고 각도도 조절할 수 있습니다. [제작기 보기](https://blog.naver.com/dhelwllcd/223815022405)
 
 ## 캐릭터
 
