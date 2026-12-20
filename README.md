@@ -61,7 +61,9 @@
 
 공개 모델을 바탕으로 개조한 ITX/mATX용 오픈 케이스입니다. 그래픽카드 지지대와 40mm 팬 거치대를 추가하고, 전면과 상단 패널을 보강했습니다.
 
-원본: [Thingiverse 4967913](https://www.thingiverse.com/thing:4967913) · [개조 버전](https://makerworld.com/en/models/2075336-itx-matx-test-bench-with-atx-psu-support) · [제작기 보기](https://blog.naver.com/dhelwllcd/224098374648)
+- **수정 전 원본:** [Thingiverse 4967913](https://www.thingiverse.com/thing:4967913)
+- **메이커월드:** [ITX/mATX Test Bench with ATX PSU Support](https://makerworld.com/en/models/2075336-itx-matx-test-bench-with-atx-psu-support)
+- **제작기:** [블로그에서 보기](https://blog.naver.com/dhelwllcd/224098374648)
 
 ## 작업실에서 쓰는 것들
 
