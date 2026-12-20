@@ -8,7 +8,7 @@
 |---|---|
 | ![흰색 조명을 켠 무대](images/diorama-stage.jpg) | ![파란색 조명을 켠 무대와 객석](images/diorama-blue-hall.jpg) |
 | **입구 계단과 간판** | **위에서 본 모습** |
-| ![입구 계단과 간판](images/diorama-stairs.jpg) | ![위에서 본 전체 구조](images/diorama-top.jpg) |
+| ![입구 계단과 간판](images/diorama-stairs.jpg) | ![위에서 본 완성 모습](images/diorama-top.jpg) |
 | **Fusion 360 첫 모델링** | **소품을 더한 모델링** |
 | ![Fusion 360 첫 모델링](images/diorama-cad-1.jpg) | ![소품을 더한 모델링](images/diorama-cad-2.jpg) |
 
